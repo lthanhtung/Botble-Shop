@@ -1,0 +1,20 @@
+{
+    "id": "thanhtung/CategoryProduct",
+    "name": "Categoryproduct",
+    "namespace": "Botble\\CategoryProduct\\",
+    "provider": "Botble\\CategoryProduct\\Providers\\CategoryProductServiceProvider",
+    "author": "",
+    "url": "",
+    "version": "1.0.0",
+    "description": "",
+    "minimum_core_version": "7.4.7",
+
+
+
+
+    "autoload": {
+        "files": [
+            "helpers/helpers.php"
+        ]
+    }
+}

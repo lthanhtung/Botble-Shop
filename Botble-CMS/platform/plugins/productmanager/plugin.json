@@ -1,0 +1,16 @@
+{
+    "id": "thanhtung/ProductManager",
+    "name": "Product Manager",
+    "namespace": "Botble\\ProductManager\\",
+    "provider": "Botble\\ProductManager\\Providers\\ProductManagerServiceProvider",
+    "author": "",
+    "url": "",
+    "version": "1.0.0",
+    "description": "",
+    "minimum_core_version": "7.4.7",
+    "autoload": {
+        "files": [
+            "helpers/helpers.php"
+        ]
+    }
+}

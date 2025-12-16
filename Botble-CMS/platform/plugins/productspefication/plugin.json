@@ -1,0 +1,11 @@
+{
+    "id": "titi/ProductSpefication",
+    "name": "Productspefication",
+    "namespace": "Botble\\ProductSpefication\\",
+    "provider": "Botble\\ProductSpefication\\Providers\\ProductSpeficationServiceProvider",
+    "author": "",
+    "url": "",
+    "version": "1.0.0",
+    "description": "",
+    "minimum_core_version": "7.4.7"
+}
